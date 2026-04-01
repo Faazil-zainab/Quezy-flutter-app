@@ -1,0 +1,28 @@
+# Flutter dependencies
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+*.lock
+pubspec.lock
+
+# Build output
+build/
+ios/Flutter/Flutter.framework/
+ios/Flutter/Flutter.podspec
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Local env
+*.jks
+key.properties
+
+# Archives
+*.zip
+*.tar.gz
