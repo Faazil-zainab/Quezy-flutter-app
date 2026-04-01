@@ -1,0 +1,38 @@
+name: quezy_mobile_app
+description: Quezy mobile app wrapping the Firebase web app in a native Flutter WebView.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # WebView for embedding web app
+  webview_flutter: ^4.2.0
+  webview_flutter_android: ^3.8.0
+  webview_flutter_wkwebview: ^3.8.0
+
+  # UI/Navigation
+  google_fonts: ^5.1.0
+  provider: ^6.0.0
+
+  # Firebase (optional, for analytics/crashlytics)
+  firebase_core: ^2.24.0
+  firebase_analytics: ^10.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Asset paths (add logos, icons, etc. here)
+  assets:
+    - assets/images/
